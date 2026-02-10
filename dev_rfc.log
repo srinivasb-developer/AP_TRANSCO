@@ -1,0 +1,885 @@
+
+**** Log file opened at 2026-01-21 22:07:46.973330 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 10672
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.222
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-21 22:07:46.973455 [24596] >> Info entry
+	Did not find config file E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project\sapnwrfc.ini.
+
+**** Log file opened at 2026-01-21 22:40:38.127903 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 23704
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.222
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-21 22:40:38.126787 [20884] >> Error entry
+	[Handle: 2505748557792	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Wed Jan 21 22:40:38 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-21 23:59:40.665265 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 27036
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.222
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-21 23:59:40.664507 [01240] >> Error entry
+	[Handle: 1801237176832	ConvID: 49046542	Target: eccdevapp.hec.aptransco.gov.in	SysID: 	SysNr: 00	User: 	Client: 400	Language: E	Codepage: 4103]
+	RfcCommunicationException: Return Value: 18, Code: RFC_CLOSED, Message: 00024error during logon
+
+**** Log file opened at 2026-01-22 09:57:40.914953 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 17920
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 10.10.11.38
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 09:57:40.913853 [14408] >> Error entry
+	[Handle: 3188124080464	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 09:57:40 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 09:59:29.426706 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 23144
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 10.10.11.38
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 09:59:29.426547 [22360] >> Error entry
+	[Handle: 2373500535680	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 09:59:29 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:03:37.010147 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 22036
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:03:37.007061 [10212] >> Error entry
+	[Handle: 2321144848416	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:03:36 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:03:48.648425 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 23156
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:03:48.648265 [20896] >> Error entry
+	[Handle: 2049523629776	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:03:48 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:03:54.039772 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 27604
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:03:54.039595 [24812] >> Error entry
+	[Handle: 2864917934672	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:03:54 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:04:05.758464 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 02360
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:04:05.758171 [20260] >> Error entry
+	[Handle: 2101207387296	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:04:05 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:04:20.738555 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 07968
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:04:20.738353 [08872] >> Error entry
+	[Handle: 2030862744720	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:04:20 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:04:47.466755 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 00848
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:04:47.466475 [11488] >> Error entry
+	[Handle: 2696477211216	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:04:47 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:04:50.277039 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 04152
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:04:50.276860 [06220] >> Error entry
+	[Handle: 1799698139664	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:04:50 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:05:27.454103 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 15516
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:05:27.453914 [02208] >> Error entry
+	[Handle: 2791838076032	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:05:27 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:06:21.534851 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 19548
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:06:21.534640 [27376] >> Error entry
+	[Handle: 2778106756208	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:06:21 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:47:41.365862 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 02952
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:47:41.365672 [04652] >> Error entry
+	[Handle: 1515958716832	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:47:41 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:47:56.648354 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 21392
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:47:56.647984 [27408] >> Error entry
+	[Handle: 2757407764528	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:47:56 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:48:08.344097 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 08724
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:48:08.343526 [12100] >> Error entry
+	[Handle: 2930442714384	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:48:08 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:48:49.106326 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 17064
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:48:49.106106 [01432] >> Error entry
+	[Handle: 1904497485040	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:48:49 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:49:10.833799 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 02416
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:49:10.833438 [28452] >> Error entry
+	[Handle: 1813097455200	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:49:10 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:49:24.567673 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 23468
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:49:24.567255 [26880] >> Error entry
+	[Handle: 2901456040352	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:49:24 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:49:29.636148 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 24200
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:49:29.635722 [19548] >> Error entry
+	[Handle: 1138786416304	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:49:29 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-22 22:49:43.743707 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 27340
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 192.168.0.171
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-22 22:49:43.743207 [21220] >> Error entry
+	[Handle: 2733231898736	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Thu Jan 22 22:49:43 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-23 17:53:04.468989 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 13144
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 10.10.11.38
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-23 17:53:04.467186 [16804] >> Error entry
+	[Handle: 1969355470624	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Fri Jan 23 17:53:04 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-23 17:53:16.506518 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 12196
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 10.10.11.38
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-23 17:53:16.506141 [32688] >> Error entry
+	[Handle: 2190186141376	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Fri Jan 23 17:53:16 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-23 17:54:27.094976 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 01544
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 10.10.11.38
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-23 17:54:27.094565 [30788] >> Error entry
+	[Handle: 2025515265536	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Fri Jan 23 17:54:27 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-01-23 17:54:29.815128 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  1 2025 21:35:24
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : E:\professional\EntroLabs\AP_TRANSCO\Ap_Transco_project
+Program                   : node
+Process ID                : 02248
+User                      : DELL
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 142 Step 12)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : BVGOPALSRINIVAS
+IP address                : 10.10.11.38
+IPv6 address              : fe80::d604:13a5:a190:5bae
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-01-23 17:54:29.814950 [02600] >> Error entry
+	[Handle: 2255331230480	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'eccdevapp.hec.aptransco.gov.in' unknown
+TIME        Fri Jan 23 17:54:29 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
